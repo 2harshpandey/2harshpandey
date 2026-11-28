@@ -16,7 +16,7 @@
 
   <rect x="1.5" y="1.5" width="1177" height="219" rx="18" fill="url(#snkBg)" stroke="url(#snkBorder)" stroke-width="1.5"/>
 
-  <text x="60" y="34" class="mono" font-size="11.5" font-weight="600" fill="#94A3B8" letter-spacing="1.1">CONTRIBUTION SNAKE // 484 CONTRIBUTIONS (53 WEEKS)</text>
+  <text x="60" y="34" class="mono" font-size="11.5" font-weight="600" fill="#94A3B8" letter-spacing="1.1">GITHUB ACTIVITY // 484 CONTRIBUTIONS OVER THE PAST YEAR</text>
 
   <g transform="translate(945, 23)">
     <text x="0" y="10" class="mono" font-size="10.5" fill="#64748B">Less</text>
