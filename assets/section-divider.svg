@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" role="presentation">
+  <defs>
+    <linearGradient id="lineBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#334155" stop-opacity="0.7"/>
+      <stop offset="80%" stop-color="#334155" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#60A5FA" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#EC4899" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="beamClip">
+      <rect x="80" y="10" width="1040" height="4" rx="2"/>
+    </clipPath>
+  </defs>
+  <rect x="40" y="11" width="1120" height="2" rx="1" fill="url(#lineBase)"/>
+  <g clip-path="url(#beamClip)">
+    <rect x="-260" y="10.5" width="260" height="3" rx="1.5" fill="url(#beam)">
+      <animate attributeName="x" from="-260" to="1200" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <circle cx="600" cy="12" r="3" fill="#818CF8" opacity="0.85">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+</svg>
