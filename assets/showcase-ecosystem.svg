@@ -1,14 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 148" width="1180" height="148" role="img" aria-label="HarshDocs and Open Source Contributions">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="100%" height="auto" role="img" aria-label="HarshDocs and Open Source Contributions">
   <defs>
-    <linearGradient id="ecoBg" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="ecoBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="50%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
     </linearGradient>
-    <linearGradient id="ecoBorder" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.4"/>
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0.4"/>
+    <linearGradient id="ecoBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.45"/>
     </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
@@ -18,27 +17,29 @@
     </style>
   </defs>
 
-  <rect x="1.5" y="1.5" width="1177" height="145" rx="18" fill="url(#ecoBg)" stroke="url(#ecoBorder)" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="637" height="237" rx="18" fill="url(#ecoBg)" stroke="url(#ecoBorder)" stroke-width="1.5"/>
 
-  <!-- Left: HarshDocs -->
-  <g transform="translate(28, 24)">
-    <rect x="0" y="0" width="118" height="24" rx="12" fill="#083344" stroke="#22D3EE" stroke-opacity="0.45"/>
+  <!-- HarshDocs Section -->
+  <g transform="translate(24, 22)">
+    <rect x="0" y="0" width="114" height="24" rx="12" fill="#083344" stroke="#22D3EE" stroke-opacity="0.45"/>
     <circle cx="14" cy="12" r="3.5" fill="#22D3EE" class="bd"/>
     <text x="25" y="16" class="mono" font-size="10.5" fill="#67E8F9" font-weight="600">PERSONAL HUB</text>
-    <text x="0" y="54" class="sans" font-size="22" font-weight="800" fill="#F8FAFC">HarshDocs</text>
-    <text x="0" y="77" class="sans" font-size="13.5" fill="#94A3B8">A personal landing page to keep cloud documents, study notes, and</text>
-    <text x="0" y="96" class="sans" font-size="13.5" fill="#94A3B8">curated playlists easily accessible across my devices.</text>
+
+    <text x="0" y="52" class="sans" font-size="24" font-weight="800" fill="#F8FAFC">HarshDocs</text>
+    <text x="0" y="74" class="sans" font-size="14" fill="#CBD5E1">Personal web hub for study resources, notes, and curated playlists.</text>
+    <text x="0" y="94" class="mono" font-size="12" fill="#60A5FA">harshdocs.netlify.app</text>
   </g>
 
-  <line x1="585" y1="22" x2="585" y2="126" stroke="#1E293B" stroke-width="1.2"/>
+  <!-- Divider -->
+  <line x1="24" y1="130" x2="616" y2="130" stroke="#1E293B" stroke-width="1"/>
 
-  <!-- Right: Community Contributions -->
-  <g transform="translate(618, 24)">
-    <rect x="0" y="0" width="180" height="24" rx="12" fill="#064E3B" stroke="#10B981" stroke-opacity="0.45"/>
-    <circle cx="14" cy="12" r="3.5" fill="#34D399" class="bd"/>
-    <text x="25" y="16" class="mono" font-size="10.5" fill="#6EE7B7" font-weight="600">COMMUNITY WORK</text>
-    <text x="0" y="54" class="sans" font-size="22" font-weight="800" fill="#F8FAFC">Open Source &amp; Packaging</text>
-    <text x="0" y="77" class="mono" font-size="12.5" fill="#CBD5E1">• microsoft/winget-pkgs #460777 (WinGet manifest for ClipToast)</text>
-    <text x="0" y="98" class="mono" font-size="12.5" fill="#94A3B8">• awesome-video-downloaders #12 [Merged] · awesome-windows #135</text>
+  <!-- Open Source Contributions -->
+  <g transform="translate(24, 148)">
+    <rect x="0" y="0" width="130" height="22" rx="11" fill="#064E3B" stroke="#10B981" stroke-opacity="0.45"/>
+    <circle cx="13" cy="11" r="3" fill="#34D399" class="bd"/>
+    <text x="22" y="15" class="mono" font-size="10" fill="#6EE7B7" font-weight="600">COMMUNITY WORK</text>
+
+    <text x="0" y="44" class="mono" font-size="12" fill="#E2E8F0">• microsoft/winget-pkgs #460777 <tspan fill="#94A3B8">(WinGet package for ClipToast)</tspan></text>
+    <text x="0" y="66" class="mono" font-size="12" fill="#E2E8F0">• awesome-video-downloaders #12 <tspan fill="#34D399">[Merged]</tspan> <tspan fill="#64748B">·</tspan> awesome-windows #135</text>
   </g>
 </svg>

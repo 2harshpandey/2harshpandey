@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" role="img" aria-label="about-me.ts profile card">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="100%" height="auto" role="img" aria-label="about-me.ts profile card">
   <defs>
     <linearGradient id="idBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B1120"/>
@@ -9,9 +9,9 @@
       <stop offset="100%" stop-color="#818CF8" stop-opacity="0.3"/>
     </linearGradient>
     <style>
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; }
-      .kw { fill: #C084FC; }
-      .id { fill: #60A5FA; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 14px; }
+      .kw { fill: #C084FC; font-weight: 600; }
+      .id { fill: #60A5FA; font-weight: 600; }
       .key { fill: #93C5FD; }
       .str { fill: #34D399; }
       .num { fill: #F472B6; }
@@ -23,29 +23,29 @@
     </style>
   </defs>
 
-  <rect x="1.5" y="1.5" width="557" height="317" rx="18" fill="url(#idBg)" stroke="url(#idBorder)" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="597" height="297" rx="18" fill="url(#idBg)" stroke="url(#idBorder)" stroke-width="1.5"/>
 
   <!-- Window Header -->
-  <rect x="2" y="2" width="556" height="40" rx="17" fill="#111827"/>
-  <rect x="2" y="24" width="556" height="18" fill="#111827"/>
-  <line x1="2" y1="42" x2="558" y2="42" stroke="#1E293B" stroke-width="1"/>
-  <circle cx="24" cy="22" r="5.5" fill="#EF4444" fill-opacity="0.85"/>
-  <circle cx="42" cy="22" r="5.5" fill="#F59E0B" fill-opacity="0.85"/>
-  <circle cx="60" cy="22" r="5.5" fill="#10B981" fill-opacity="0.85"/>
-  <text x="84" y="26" class="mono" fill="#94A3B8" font-size="12">about-me.ts</text>
-  <circle cx="496" cy="22" r="3.5" fill="#10B981" class="pg"/>
-  <text x="506" y="26" class="mono" fill="#34D399" font-size="11">DU</text>
+  <rect x="2" y="2" width="596" height="38" rx="17" fill="#111827"/>
+  <rect x="2" y="22" width="596" height="18" fill="#111827"/>
+  <line x1="2" y1="40" x2="598" y2="40" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="24" cy="20" r="5.5" fill="#EF4444" fill-opacity="0.85"/>
+  <circle cx="42" cy="20" r="5.5" fill="#F59E0B" fill-opacity="0.85"/>
+  <circle cx="60" cy="20" r="5.5" fill="#10B981" fill-opacity="0.85"/>
+  <text x="84" y="24" class="mono" fill="#94A3B8" font-size="12.5">about-me.ts</text>
+  <circle cx="536" cy="20" r="3.5" fill="#10B981" class="pg"/>
+  <text x="546" y="24" class="mono" fill="#34D399" font-size="11.5">DU</text>
 
-  <!-- Code Snippet -->
-  <g transform="translate(24, 72)">
+  <!-- Code Content -->
+  <g transform="translate(26, 68)">
     <text y="0"   class="mono"><tspan class="kw">export const</tspan> <tspan class="id">harsh</tspan> <tspan class="punc">= {</tspan></text>
     <text y="26"  class="mono">  <tspan class="key">studies</tspan><tspan class="punc">:</tspan>       <tspan class="str">"BA (Hons) English @ DU"</tspan><tspan class="punc">,</tspan></text>
     <text y="52"  class="mono">  <tspan class="key">interests</tspan><tspan class="punc">:</tspan>     <tspan class="punc">[</tspan><tspan class="str">"Web dev"</tspan><tspan class="punc">,</tspan> <tspan class="str">"Windows tools"</tspan><tspan class="punc">],</tspan></text>
     <text y="78"  class="mono">  <tspan class="key">approach</tspan><tspan class="punc">:</tspan>      <tspan class="str">"Self-taught by trial and error"</tspan><tspan class="punc">,</tspan></text>
     <text y="104" class="mono">  <tspan class="key">projects</tspan><tspan class="punc">:</tspan>      <tspan class="punc">[</tspan><tspan class="str">"PulseChat"</tspan><tspan class="punc">,</tspan> <tspan class="str">"ClipToast"</tspan><tspan class="punc">],</tspan></text>
-    <text y="130" class="mono">  <tspan class="key">currentGoal</tspan><tspan class="punc">:</tspan>   <tspan class="str">"Building useful small tools"</tspan><tspan class="punc">,</tspan></text>
-    <text y="156" class="mono">  <tspan class="key">learningEveryDay</tspan><tspan class="punc">:</tspan> <tspan class="num">true</tspan><tspan class="punc">,</tspan></text>
-    <text y="182" class="mono">  <tspan class="key">openToFeedback</tspan><tspan class="punc">:</tspan>   <tspan class="num">true</tspan></text>
+    <text y="130" class="mono">  <tspan class="key">goal</tspan><tspan class="punc">:</tspan>          <tspan class="str">"Building useful small tools"</tspan><tspan class="punc">,</tspan></text>
+    <text y="156" class="mono">  <tspan class="key">learningDaily</tspan><tspan class="punc">:</tspan> <tspan class="num">true</tspan><tspan class="punc">,</tspan></text>
+    <text y="182" class="mono">  <tspan class="key">openToFeedback</tspan><tspan class="punc">:</tspan><tspan class="num">true</tspan></text>
     <text y="208" class="mono"><tspan class="punc">};</tspan></text>
     <rect x="22" y="195" width="8" height="16" rx="1.5" fill="#60A5FA" class="cur"/>
   </g>
