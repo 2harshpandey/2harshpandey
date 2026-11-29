@@ -7,11 +7,12 @@
 <br /><br />
 
 <a href="https://pulsechat.tech/about-developer">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1200&color=60A5FA&center=true&vCenter=true&width=435&height=36&lines=Student+%40+University+of+Delhi;Building+PulseChat+and+ClipToast;Learning+web+dev+and+desktop+utilities;Tinkering+and+learning+by+doing" alt="Typing banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=435&height=36&lines=Student+%40+University+of+Delhi;Building+PulseChat+and+ClipToast;Learning+web+dev+and+desktop+utilities;Tinkering+and+learning+by+doing" alt="Typing banner" />
 </a>
 
 <br /><br />
 
+<!-- Interactive Quick Action Badges -->
 <p align="center">
   <a href="https://pulsechat.tech">
     <img src="https://img.shields.io/badge/PulseChat-pulsechat.tech-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="PulseChat Live" />
@@ -31,7 +32,7 @@
   <a href="mailto:harshp9026@gmail.com">
     <img src="https://img.shields.io/badge/Email-harshp9026%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=2harshpandey&color=6366F1&style=flat-square&label=Views" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=2harshpandey&color=38BDF8&style=flat-square&label=Views" alt="Profile Views" />
 </p>
 
 </div>
@@ -76,21 +77,51 @@ Outside of my coursework, I taught myself software development through curiosity
   </a>
 </p>
 
+<!-- Interactive Accordion 1: Deep Dive -->
 <details>
-  <summary>Click here for quick notes on these projects</summary>
+  <summary><strong>🔍 Click to explore architectural highlights &amp; features</strong></summary>
   <br />
 
-  ### PulseChat (Web App)
-  A real-time web chat application where anyone can join or create rooms without signing up. Built with React, TypeScript, Node.js, Express, and native WebSockets. Includes voice notes with waveforms, media preview galleries, and responsive light and dark themes.
+  ### 💬 PulseChat (Real-Time Web Application)
+  A real-time web chat platform built for quick communication without login friction.
+  - **Zero Signup:** Pick any nickname to enter the global lounge, browse public rooms, or join password-protected private rooms.
+  - **Native WebSockets:** Sub-second latency, heartbeat keepalives, reconnect logic, and granular presence indicators (typing, voice recording).
+  - **Rich Audio &amp; Media:** 36-bar interactive acoustic voice waveforms, mosaic photo albums, side gallery explorer, and full light/dark mode parity.
+  - **Stack:** React 18, TypeScript, Vite, Node.js, Express, native WebSockets, MongoDB, Cloudinary.
   - **Links:** [Live App (pulsechat.tech)](https://pulsechat.tech) · [GitHub Repository](https://github.com/2harshpandey/pulse-chat)
 
-  ### ClipToast (Windows Utility)
-  A lightweight background tray application for Windows 10 and 11. It lets you download media from clipboard links using hotkeys, powered by yt-dlp and FFmpeg, with progress and playback controls inside native Windows toast notifications.
+  ### ⚡ ClipToast (Windows Tray Media Downloader)
+  A lightweight background utility for Windows 10 and 11 that downloads media directly from clipboard links.
+  - **Global Hotkeys:** `Ctrl + Alt + G` for universal H.264/AAC MP4 video, `Ctrl + Alt + A` for tagged 320kbps MP3 audio with album artwork.
+  - **Instagram Audio Synthesizer:** Merges Instagram photo posts with their attached audio streams into ready-to-share MP4 videos via FFmpeg.
+  - **Native Toast Controls:** Progress bar, download speed, and ETA right inside interactive Windows notifications, with direct Cancel and Play buttons.
+  - **Stack:** PowerShell, C#, NSIS, yt-dlp, FFmpeg.
   - **Links:** [GitHub Repository](https://github.com/2harshpandey/ClipToast) · [Releases](https://github.com/2harshpandey/ClipToast/releases)
 
-  ### HarshDocs &amp; Open Source
-  - **HarshDocs:** A simple responsive landing page to keep study links, cloud documents, and playlists handy ([harshdocs.netlify.app](https://harshdocs.netlify.app)).
-  - **Community PRs:** Submitted a WinGet package manifest for ClipToast to the official Microsoft community repository ([#460777](https://github.com/microsoft/winget-pkgs/pull/460777)), and contributed to open source downloader lists.
+  ### 📚 HarshDocs &amp; Open Source
+  - **HarshDocs:** Personal responsive resource portal for cloud documents, study notes, and playlists ([harshdocs.netlify.app](https://harshdocs.netlify.app)).
+  - **WinGet Manifest:** Submitted `2harshpandey.ClipToast` to the official Microsoft community repository ([PR #460777](https://github.com/microsoft/winget-pkgs/pull/460777)).
+  - **Community Lists:** Contributed ClipToast to `awesome-video-downloaders` ([PR #12 - Merged](https://github.com/antonio-orionus/awesome-video-downloaders/pull/12)) and `awesome-windows` ([PR #135](https://github.com/thechampagne/awesome-windows/pull/135)).
+</details>
+
+<!-- Interactive Accordion 2: Quick Start & Commands -->
+<details>
+  <summary><strong>💻 Click to view quick commands &amp; run locally</strong></summary>
+  <br />
+
+  ```bash
+  # Clone and run PulseChat locally
+  git clone https://github.com/2harshpandey/pulse-chat.git
+  cd pulse-chat
+  npm install
+  npm run dev
+  ```
+
+  ```powershell
+  # Download ClipToast on Windows via GitHub Releases
+  # Or run portable version directly (no admin rights needed):
+  Invoke-WebRequest -Uri "https://github.com/2harshpandey/ClipToast/releases/latest/download/ClipToast-v1.1.4-portable.zip" -OutFile "ClipToast.zip"
+  ```
 </details>
 
 <img src="./assets/section-divider.svg" width="100%" alt="" />

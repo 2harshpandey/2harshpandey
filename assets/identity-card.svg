@@ -1,15 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="100%" height="auto" role="img" aria-label="about-me.ts profile card">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 310" width="100%" height="auto" role="img" aria-label="about-me.ts profile card">
   <defs>
     <linearGradient id="idBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="100%" stop-color="#0F172A"/>
+      <stop offset="0%" stop-color="#0A101D"/>
+      <stop offset="50%" stop-color="#0E172A"/>
+      <stop offset="100%" stop-color="#080D18"/>
     </linearGradient>
-    <linearGradient id="idBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.3"/>
+
+    <linearGradient id="idGlassBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="35%" stop-color="#60A5FA" stop-opacity="0.3"/>
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.35"/>
     </linearGradient>
+
+    <linearGradient id="idSpecular" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="idClip">
+      <rect x="2" y="2" width="596" height="306" rx="18"/>
+    </clipPath>
+
     <style>
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 14px; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, monospace; font-size: 14px; }
       .kw { fill: #C084FC; font-weight: 600; }
       .id { fill: #60A5FA; font-weight: 600; }
       .key { fill: #93C5FD; }
@@ -23,30 +38,41 @@
     </style>
   </defs>
 
-  <rect x="1.5" y="1.5" width="597" height="297" rx="18" fill="url(#idBg)" stroke="url(#idBorder)" stroke-width="1.5"/>
+  <g clip-path="url(#idClip)">
+    <rect width="600" height="310" fill="url(#idBg)"/>
 
-  <!-- Window Header -->
-  <rect x="2" y="2" width="596" height="38" rx="17" fill="#111827"/>
-  <rect x="2" y="22" width="596" height="18" fill="#111827"/>
-  <line x1="2" y1="40" x2="598" y2="40" stroke="#1E293B" stroke-width="1"/>
-  <circle cx="24" cy="20" r="5.5" fill="#EF4444" fill-opacity="0.85"/>
-  <circle cx="42" cy="20" r="5.5" fill="#F59E0B" fill-opacity="0.85"/>
-  <circle cx="60" cy="20" r="5.5" fill="#10B981" fill-opacity="0.85"/>
-  <text x="84" y="24" class="mono" fill="#94A3B8" font-size="12.5">about-me.ts</text>
-  <circle cx="536" cy="20" r="3.5" fill="#10B981" class="pg"/>
-  <text x="546" y="24" class="mono" fill="#34D399" font-size="11.5">DU</text>
+    <!-- Specular Highlight along Top -->
+    <line x1="20" y1="3" x2="580" y2="3" stroke="url(#idSpecular)" stroke-width="1.5"/>
 
-  <!-- Code Content -->
-  <g transform="translate(26, 68)">
-    <text y="0"   class="mono"><tspan class="kw">export const</tspan> <tspan class="id">harsh</tspan> <tspan class="punc">= {</tspan></text>
-    <text y="26"  class="mono">  <tspan class="key">studies</tspan><tspan class="punc">:</tspan>       <tspan class="str">"BA (Hons) English @ DU"</tspan><tspan class="punc">,</tspan></text>
-    <text y="52"  class="mono">  <tspan class="key">interests</tspan><tspan class="punc">:</tspan>     <tspan class="punc">[</tspan><tspan class="str">"Web dev"</tspan><tspan class="punc">,</tspan> <tspan class="str">"Windows tools"</tspan><tspan class="punc">],</tspan></text>
-    <text y="78"  class="mono">  <tspan class="key">approach</tspan><tspan class="punc">:</tspan>      <tspan class="str">"Self-taught by trial and error"</tspan><tspan class="punc">,</tspan></text>
-    <text y="104" class="mono">  <tspan class="key">projects</tspan><tspan class="punc">:</tspan>      <tspan class="punc">[</tspan><tspan class="str">"PulseChat"</tspan><tspan class="punc">,</tspan> <tspan class="str">"ClipToast"</tspan><tspan class="punc">],</tspan></text>
-    <text y="130" class="mono">  <tspan class="key">goal</tspan><tspan class="punc">:</tspan>          <tspan class="str">"Building useful small tools"</tspan><tspan class="punc">,</tspan></text>
-    <text y="156" class="mono">  <tspan class="key">learningDaily</tspan><tspan class="punc">:</tspan> <tspan class="num">true</tspan><tspan class="punc">,</tspan></text>
-    <text y="182" class="mono">  <tspan class="key">openToFeedback</tspan><tspan class="punc">:</tspan><tspan class="num">true</tspan></text>
-    <text y="208" class="mono"><tspan class="punc">};</tspan></text>
-    <rect x="22" y="195" width="8" height="16" rx="1.5" fill="#60A5FA" class="cur"/>
+    <!-- macOS Window Header Bar -->
+    <rect x="2" y="2" width="596" height="40" rx="17" fill="#111827" fill-opacity="0.9"/>
+    <rect x="2" y="24" width="596" height="18" fill="#111827" fill-opacity="0.9"/>
+    <line x1="2" y1="42" x2="598" y2="42" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Apple Window Controls -->
+    <circle cx="24" cy="21" r="5.5" fill="#EF4444" fill-opacity="0.85"/>
+    <circle cx="42" cy="21" r="5.5" fill="#F59E0B" fill-opacity="0.85"/>
+    <circle cx="60" cy="21" r="5.5" fill="#10B981" fill-opacity="0.85"/>
+
+    <text x="84" y="25" class="mono" fill="#94A3B8" font-size="12.5">about-me.ts</text>
+    <circle cx="536" cy="21" r="3.5" fill="#10B981" class="pg"/>
+    <text x="546" y="25" class="mono" fill="#34D399" font-size="11.5">DU</text>
+
+    <!-- Code Content -->
+    <g transform="translate(26, 70)">
+      <text y="0"   class="mono"><tspan class="kw">export const</tspan> <tspan class="id">harsh</tspan> <tspan class="punc">= {</tspan></text>
+      <text y="26"  class="mono">  <tspan class="key">studies</tspan><tspan class="punc">:</tspan>       <tspan class="str">"BA (Hons) English @ DU"</tspan><tspan class="punc">,</tspan></text>
+      <text y="52"  class="mono">  <tspan class="key">interests</tspan><tspan class="punc">:</tspan>     <tspan class="punc">[</tspan><tspan class="str">"Web dev"</tspan><tspan class="punc">,</tspan> <tspan class="str">"Windows tools"</tspan><tspan class="punc">],</tspan></text>
+      <text y="78"  class="mono">  <tspan class="key">approach</tspan><tspan class="punc">:</tspan>      <tspan class="str">"Self-taught by trial and error"</tspan><tspan class="punc">,</tspan></text>
+      <text y="104" class="mono">  <tspan class="key">projects</tspan><tspan class="punc">:</tspan>      <tspan class="punc">[</tspan><tspan class="str">"PulseChat"</tspan><tspan class="punc">,</tspan> <tspan class="str">"ClipToast"</tspan><tspan class="punc">],</tspan></text>
+      <text y="130" class="mono">  <tspan class="key">goal</tspan><tspan class="punc">:</tspan>          <tspan class="str">"Building useful small tools"</tspan><tspan class="punc">,</tspan></text>
+      <text y="156" class="mono">  <tspan class="key">learningDaily</tspan><tspan class="punc">:</tspan> <tspan class="num">true</tspan><tspan class="punc">,</tspan></text>
+      <text y="182" class="mono">  <tspan class="key">openToFeedback</tspan><tspan class="punc">:</tspan><tspan class="num">true</tspan></text>
+      <text y="208" class="mono"><tspan class="punc">};</tspan></text>
+      <rect x="22" y="195" width="8" height="16" rx="1.5" fill="#60A5FA" class="cur"/>
+    </g>
   </g>
+
+  <!-- Outer Glass Frame -->
+  <rect x="2" y="2" width="596" height="306" rx="18" fill="none" stroke="url(#idGlassBorder)" stroke-width="1.5"/>
 </svg>

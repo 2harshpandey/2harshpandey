@@ -1,82 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="100%" height="auto" role="img" aria-label="ClipToast Project Card">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="100%" height="auto" role="img" aria-label="ClipToast Project Card">
   <defs>
     <linearGradient id="ctBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#110B1E"/>
-      <stop offset="100%" stop-color="#0F172A"/>
+      <stop offset="0%" stop-color="#120A1E"/>
+      <stop offset="50%" stop-color="#180F2A"/>
+      <stop offset="100%" stop-color="#0E0818"/>
     </linearGradient>
-    <linearGradient id="ctBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.62"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.35"/>
+
+    <linearGradient id="ctGlassBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="30%" stop-color="#F472B6" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.4"/>
     </linearGradient>
-    <radialGradient id="ctGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.22"/>
+
+    <linearGradient id="ctSpecular" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="ctOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.25"/>
       <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="progGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+
+    <linearGradient id="progFill" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#6366F1"/>
       <stop offset="50%" stop-color="#EC4899"/>
       <stop offset="100%" stop-color="#22D3EE"/>
     </linearGradient>
+
+    <clipPath id="ctClip">
+      <rect x="2" y="2" width="676" height="296" rx="20"/>
+    </clipPath>
+
     <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-      @keyframes pulsePink { 0%,100%{opacity:1} 50%{opacity:.4} }
-      .pp { animation: pulsePink 1.8s ease-in-out infinite; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      @keyframes pulsePink { 0%,100%{opacity:1} 50%{opacity:.35} }
+      .pinkAnim { animation: pulsePink 2s ease-in-out infinite; }
     </style>
   </defs>
 
-  <rect x="1.5" y="1.5" width="637" height="277" rx="18" fill="url(#ctBg)" stroke="url(#ctBorder)" stroke-width="1.5"/>
-  <circle cx="530" cy="60" r="140" fill="url(#ctGlow)"/>
+  <g clip-path="url(#ctClip)">
+    <rect width="680" height="300" fill="url(#ctBg)"/>
+    <circle cx="560" cy="70" r="180" fill="url(#ctOrb)"/>
 
-  <!-- Top Badges -->
-  <g transform="translate(24, 22)">
-    <rect x="0" y="0" width="138" height="26" rx="13" fill="#2A1230" stroke="#EC4899" stroke-opacity="0.45"/>
-    <circle cx="15" cy="13" r="4" fill="#F472B6" class="pp"/>
-    <text x="28" y="17" class="mono" font-size="11" fill="#F9A8D4" font-weight="600">WINDOWS UTILITY</text>
+    <!-- Specular Glare along Top -->
+    <line x1="30" y1="3" x2="650" y2="3" stroke="url(#ctSpecular)" stroke-width="1.5"/>
 
-    <rect x="508" y="0" width="84" height="26" rx="13" fill="#1E293B" stroke="#334155"/>
-    <text x="550" y="17" text-anchor="middle" class="mono" font-size="11.5" fill="#F472B6" font-weight="600">v1.1.4</text>
+    <!-- Top Row Header -->
+    <g transform="translate(26, 24)">
+      <rect x="0" y="0" width="144" height="26" rx="13" fill="#2E1236" fill-opacity="0.8" stroke="#F472B6" stroke-opacity="0.4"/>
+      <circle cx="15" cy="13" r="4" fill="#F472B6" class="pinkAnim"/>
+      <text x="28" y="17" class="mono" font-size="11" fill="#F9A8D4" font-weight="600">WINDOWS UTILITY</text>
+
+      <rect x="544" y="0" width="84" height="26" rx="13" fill="#0F172A" stroke="#334155"/>
+      <text x="586" y="17" text-anchor="middle" class="mono" font-size="11.5" fill="#F472B6" font-weight="600">v1.1.4</text>
+    </g>
+
+    <!-- Title and Subtitle -->
+    <text x="26" y="86" class="sans" font-size="32" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">ClipToast</text>
+    <text x="26" y="112" class="sans" font-size="15" font-weight="500" fill="#CBD5E1">Clipboard media downloader with native Windows toast notifications.</text>
+    <text x="26" y="132" class="sans" font-size="13" fill="#94A3B8">Powered by yt-dlp and FFmpeg, running quietly in the system tray.</text>
+
+    <!-- Frosted Notification Simulation Strip -->
+    <g transform="translate(26, 150)">
+      <rect x="0" y="0" width="628" height="58" rx="12" fill="#0B1222" fill-opacity="0.85" stroke="#1E293B" stroke-width="1"/>
+      <line x1="10" y1="1" x2="618" y2="1" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+
+      <!-- Shortcut Badge -->
+      <rect x="14" y="15" width="96" height="28" rx="7" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+      <text x="62" y="33" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#F8FAFC">Ctrl+Alt+G</text>
+      <line x1="122" y1="15" x2="122" y2="43" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- Progress Track -->
+      <text x="136" y="27" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Downloading MP4 via yt-dlp &amp; FFmpeg</text>
+      <rect x="136" y="34" width="380" height="9" rx="4.5" fill="#1E293B"/>
+      <rect x="136" y="34" width="60" height="9" rx="4.5" fill="url(#progFill)">
+        <animate attributeName="width" values="40;380;380;40" keyTimes="0;0.7;0.88;1" dur="4s" repeatCount="indefinite"/>
+      </rect>
+
+      <text x="606" y="33" text-anchor="end" class="mono" font-size="11" fill="#F472B6">1,000+ SITES</text>
+    </g>
+
+    <!-- Bottom Row Tech Pills -->
+    <g transform="translate(26, 226)" class="mono" font-size="11.5">
+      <rect x="0"   y="0" width="98" height="24" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-opacity="0.5"/>
+      <text x="49"  y="16" text-anchor="middle" fill="#93C5FD">PowerShell</text>
+
+      <rect x="106" y="0" width="48" height="24" rx="6" fill="#2E1065" stroke="#8B5CF6" stroke-opacity="0.55"/>
+      <text x="130" y="16" text-anchor="middle" fill="#DDD6FE">C#</text>
+
+      <rect x="162" y="0" width="70" height="24" rx="6" fill="#450A0A" stroke="#EF4444" stroke-opacity="0.55"/>
+      <text x="197" y="16" text-anchor="middle" fill="#FCA5A5">yt-dlp</text>
+
+      <rect x="240" y="0" width="70" height="24" rx="6" fill="#064E3B" stroke="#10B981" stroke-opacity="0.55"/>
+      <text x="275" y="16" text-anchor="middle" fill="#6EE7B7">FFmpeg</text>
+    </g>
+
+    <text x="26"  y="280" class="mono" font-size="12" fill="#F472B6">github.com/2harshpandey/ClipToast</text>
+    <text x="654" y="280" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#F9A8D4">View Releases →</text>
   </g>
 
-  <!-- Title & Description -->
-  <text x="24" y="82" class="sans" font-size="30" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">ClipToast</text>
-  <text x="24" y="108" class="sans" font-size="15" font-weight="500" fill="#CBD5E1">Clipboard media downloader with native Windows notifications.</text>
-  <text x="24" y="128" class="sans" font-size="13" fill="#94A3B8">Powered by yt-dlp and FFmpeg, running quietly in the system tray.</text>
-
-  <!-- Progress Bar Strip -->
-  <g transform="translate(24, 144)">
-    <rect x="0" y="0" width="592" height="52" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
-
-    <!-- Shortcut Badge -->
-    <rect x="12" y="13" width="92" height="26" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1"/>
-    <text x="58" y="30" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#F8FAFC">Ctrl+Alt+G</text>
-    <line x1="116" y1="12" x2="116" y2="40" stroke="#1E293B" stroke-width="1"/>
-
-    <!-- Progress Track -->
-    <text x="130" y="23" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Downloading MP4 (H.264/AAC)</text>
-    <rect x="130" y="30" width="370" height="9" rx="4.5" fill="#1E293B"/>
-    <rect x="130" y="30" width="60" height="9" rx="4.5" fill="url(#progGrad)">
-      <animate attributeName="width" values="40;370;370;40" keyTimes="0;0.7;0.88;1" dur="4s" repeatCount="indefinite"/>
-    </rect>
-
-    <text x="572" y="30" text-anchor="end" class="mono" font-size="11" fill="#F472B6">1,000+ SITES</text>
-  </g>
-
-  <!-- Tech Tags & Link -->
-  <g transform="translate(24, 212)" class="mono" font-size="11.5">
-    <rect x="0"   y="0" width="94" height="24" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-opacity="0.5"/>
-    <text x="47"  y="16" text-anchor="middle" fill="#93C5FD">PowerShell</text>
-
-    <rect x="102" y="0" width="48" height="24" rx="6" fill="#2E1065" stroke="#8B5CF6" stroke-opacity="0.55"/>
-    <text x="126" y="16" text-anchor="middle" fill="#DDD6FE">C#</text>
-
-    <rect x="158" y="0" width="70" height="24" rx="6" fill="#450A0A" stroke="#EF4444" stroke-opacity="0.55"/>
-    <text x="193" y="16" text-anchor="middle" fill="#FCA5A5">yt-dlp</text>
-
-    <rect x="236" y="0" width="70" height="24" rx="6" fill="#064E3B" stroke="#10B981" stroke-opacity="0.55"/>
-    <text x="271" y="16" text-anchor="middle" fill="#6EE7B7">FFmpeg</text>
-  </g>
-
-  <text x="24"  y="262" class="mono" font-size="12" fill="#F472B6">github.com/2harshpandey/ClipToast</text>
-  <text x="616" y="262" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#F9A8D4">View releases →</text>
+  <!-- Outer Glass Frame -->
+  <rect x="2" y="2" width="676" height="296" rx="20" fill="none" stroke="url(#ctGlassBorder)" stroke-width="1.5"/>
 </svg>
